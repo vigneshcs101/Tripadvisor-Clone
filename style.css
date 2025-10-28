@@ -1,0 +1,172 @@
+*{
+ padding:0;
+ margin:0;
+  
+}
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+.navbar__s1 {
+    width: 200px;
+    height: 100px;
+}
+
+.navbar__s2 {
+    display: flex;
+    gap: 30px;
+}
+
+.head {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    font-weight: bold;
+}
+
+.search {
+    display: flex;
+    justify-content: space-between;
+    border-radius: 30px;
+    padding: 10px;
+    margin-left: 450px;
+    border: solid black 1px;
+    width: 40%;
+    align-items: center;
+    margin-top:10px;
+}
+.search__s1{
+   
+    margin-top: 5px;
+}
+
+
+.search input {
+    border: none;
+    width:400px;
+    background-color: transparent;
+    
+}
+
+
+.search img {
+    width: 20px;
+    height: 20px;
+}
+.search__btn button{
+    margin-top: 5px;
+   background-color: greenyellow;
+   border-radius:30px;
+   font-size: large;
+   border:none;
+   padding:10px;
+   border:solid green 1px;
+}
+
+.container{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    border:solid greenyellow;
+    margin-top:20px;
+    background-color: greenyellow;
+   margin-left:200px;
+   margin-right:360px;
+   gap:50px;
+   padding-right: 20px;
+   width:70%;
+}
+.container img{
+    width:600px;
+    height:350px;
+    padding:20px;
+    border-radius:30px;
+}
+.container__s1 button{
+    background-color: black;
+    color:white;
+    padding:10px;
+    border-radius:20px;
+    margin-top: 10px;
+    
+}
+.trip{
+    padding:10px;
+}
+.trips{
+    display:flex;
+    gap:10px;
+    padding:10px;
+    justify-content: space-between;
+}
+.trips img{
+  
+    width:350px;
+    height:200px;
+   
+}
+.trips__s1{
+    position:relative
+}
+.trips__s2{
+    position:relative
+}
+.trips__s3{
+    position:relative
+}
+.trips__s4{
+    position:relative
+}
+
+.trips__s1 h4{
+    position:absolute;
+    bottom: 20px;
+    left:5px;
+     color:white;
+    font-size: 25px;
+}
+.trips__s2 h4{
+   position:absolute;
+ bottom: 20px;
+    left:5px;
+     color:white;
+    font-size: 25px;
+}
+.trips__s3 h4{
+    position:absolute;
+     bottom: 20px;
+    left:5px;
+     color:white;
+    font-size: 25px;
+}
+.trips__s4 h4{
+   position:absolute;
+    bottom: 20px;
+    left:5px;
+    color:white;
+    font-size: 25px;
+}
+
+.explore__heading{
+    margin-top: 50px;
+}
+.explore{
+    display:flex;
+    justify-content:space-between;
+   
+}
+.explore img{
+    width:350px;
+    height:200px;
+   margin: 10px;
+}
+
+
